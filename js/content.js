@@ -130,29 +130,5 @@ window.courseContent = {
           <li>Redondear demasiado pronto.</li>
         </ul>
       </div>`
-  },
-
-  week6: {
-    title: "Semana 6 · Ingeniería Económica",
-    subtitle: "Material de estudio correspondiente a la semana 6",
-    html: `
-      <div class="detail-content">
-        <h3>Semana 6</h3>
-        <p>En esta semana se presentan los nuevos contenidos de Ingeniería Económica.</p>
-        <p>Consulta el documento PDF de la semana 6 para revisar los temas, conceptos, fórmulas y ejercicios correspondientes.</p>
-        <div class="example-box"><strong>Material de apoyo:</strong> S6-U1_IE_2C.pdf</div>
-      </div>`
-  },
-
-  week7: {
-    title: "Semana 7 · Ingeniería Económica",
-    subtitle: "Material de estudio correspondiente a la semana 7",
-    html: `
-      <div class="detail-content">
-        <h3>Semana 7</h3>
-        <p>En esta semana se presentan los nuevos contenidos de Ingeniería Económica.</p>
-        <p>Consulta el documento PDF de la semana 7 para revisar los temas, conceptos, fórmulas y ejercicios correspondientes.</p>
-        <div class="example-box"><strong>Material de apoyo:</strong> S7-U1_IE_2C.pdf</div>
-      </div>`
   }
 };
